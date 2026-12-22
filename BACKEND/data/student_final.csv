@@ -1,0 +1,31 @@
+student_id,student_name,marks,attendance_percentage,attendance_status,grade,attendance_flag,rank
+S001,Aarav,88.0,92,Present,A,Eligible,4.0
+S002,Diya,76.0,85,Present,B,Eligible,10.0
+S003,Kabir,91.0,96,Present,A,Eligible,2.0
+S004,Anaya,67.0,78,Present,C,Eligible,15.0
+S005,Vivaan,54.0,72,Present,D,Low Attendance,19.0
+S006,Isha,91.0,88,Present,A,Eligible,2.0
+S007,Arjun,39.0,81,Present,F,Eligible,24.0
+S008,Meera,82.0,74,Present,A,Low Attendance,7.0
+S009,Reyansh,73.0,90,Present,B,Eligible,11.0
+S010,Sara,0.0,68,Absent,AB,Low Attendance,
+S011,Advik,64.0,77,Present,C,Eligible,16.0
+S012,Myra,85.0,94,Present,A,Eligible,6.0
+S013,Krishna,48.0,69,Present,D,Low Attendance,21.0
+S014,Aadhya,77.0,82,Present,B,Eligible,9.0
+S015,Rohan,91.0,91,Present,A,Eligible,2.0
+S016,Kiara,58.0,73,Present,D,Low Attendance,18.0
+S017,Atharv,69.0,79,Present,C,Eligible,13.0
+S018,Pari,33.0,86,Present,F,Eligible,25.0
+S019,Dhruv,80.0,75,Present,A,Eligible,8.0
+S020,Tara,72.0,71,Present,B,Low Attendance,12.0
+S021,Yuvaan,95.0,98,Present,A,Eligible,1.0
+S022,Saanvi,62.0,83,Present,C,Eligible,17.0
+S023,Ayaan,45.0,76,Present,D,Eligible,22.0
+S024,Navya,86.0,89,Present,A,Eligible,5.0
+S025,Ishaan,77.0,75,Present,B,Eligible,9.0
+S026,Riya,52.0,64,Present,D,Low Attendance,20.0
+S027,Manav,68.0,80,Present,C,Eligible,14.0
+S028,Avni,90.0,93,Present,A,Eligible,3.0
+S029,Dev,41.0,74,Present,D,Low Attendance,23.0
+S030,Zoya,77.0,87,Present,B,Eligible,9.0
